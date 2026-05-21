@@ -1,0 +1,2 @@
+recursive-include csrc *.cu *.cpp *.cuh
+recursive-include docs *.md

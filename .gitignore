@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ninja_log
+.ninja_deps
+build/
+dist/
+*.egg-info/
